@@ -400,4 +400,4 @@ For more contribution details, please check [CONTRIBUTORS.md](CONTRIBUTORS.md).
 - [ ] Found a sect / Become emperor
 - [ ] Novelization & Imaging & Video of history/events
 - [ ] Skill agentification, cultivators independently plan, analyze, call tools, and make decisions
-- [ ] Integrate your own Claw into the cultivation world
+- [ ] Integrate your own Claw into the cultivation world.
